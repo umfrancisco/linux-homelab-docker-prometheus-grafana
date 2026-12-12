@@ -6,9 +6,6 @@
 [![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow.svg)](#status-do-projeto)
 <!-- Opcional: adicione badges de build, testes ou deploy -->
 
-🔗 **Demo / Deploy:** [https://seu-projeto.exemplo.com](https://seu-projeto.exemplo.com)  
-📚 **Documentação / API:** [https://docs.seu-projeto.exemplo.com](https://docs.seu-projeto.exemplo.com)
-
 ---
 
 ## 📸 Demonstração
