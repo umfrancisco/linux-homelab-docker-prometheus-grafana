@@ -1,3 +1,11 @@
+# **Linux Homelab Infrastructure & Monitoring**
+
+- Configured and administered a Linux server with remote access via SSH.
+- Containerized monitoring services using Docker Compose, including Prometheus, Grafana, Node Exporter, and cAdvisor.
+- Implemented infrastructure monitoring dashboards for CPU, memory, disk, network, and container resource utilization.
+- Configured Prometheus metrics collection and performed infrastructure troubleshooting using Linux system tools and container logs.
+- Applied basic network security practices, service management, and persistent storage configuration.
+
 ## How to start
 
 ```bash
